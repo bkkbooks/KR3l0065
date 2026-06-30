@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3l0065/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書子部十二
+  hash: sha256:b91c7627c34399fce720371900e7def4c0469982b792a8bd4a0a78b88d470d59
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3l0065_WYG_000-1a, image: WYG1038/WYG1038-0707a.png}
+body:
+  text: 提要張氏可書一卷小說家𩔖一雜事之屬臣等謹案張氏可書一卷宋史藝文志陳振孫書錄解題晁公武讀書志皆不著錄文淵閣書目載有一冊亦不詳撰人名氏惟愛日齋叢抄引其中司馬光文彦博論僧換道流一事稱為張知甫可書知甫不知何許人今考書中所紀有僕頃在京師因幹出南薫門事又有見海賈鬻龍涎香扵明節皇后閣事是在宣和之初嘗官汴京中間復有紹興丁巳戊午紀年及劉豫僣號中原事則入南渡後二十餘年矣盖其人生扵北宋末年猶及見汴梁全盛之日故都遺事目擊頗詳迨其晩嵗追述為書不無滄桑今昔之感故扵徽宗時朝廷故實紀錄尤多往往意存鑑戒其餘瑣聞佚事為他説家所不載者亦多有益談資雖詼諧神怪之説雜厠其間不免失扵冗雜而按其本㫖實亦孟元老東京夢華錄之流未嘗不可存備攷覈也其書元目已佚今據永樂大典收各韻内者採掇裒輯共得五十條謹編為一卷以存其槩云乾隆四十六年九月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:c8e7ebc70d7392b01e5d2844b6b8c23fb4f8e4283636b5d0e76fed8c8dd02a46
+metadata:
+  title: 張氏可書
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:39:11.897078'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR3l0065/KR3l0065_000.txt
+hash: sha256:4bf6a83dde12312dcb1cbab7364a64dc3a2548bfee01ddb984cc6faae9a151a4
