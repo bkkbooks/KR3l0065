@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR3l0065_000.yaml, hash: 'sha256:5a61367fd3dba04f2036d7dd0a99194fda971b06b340943541e3e0a3bdcd80a8'}
   - {seq: 1, filename: KR3l0065_001.yaml, hash: 'sha256:1b68a026c707cd5fb25aca9f141f2a4fe08779ce10ece6d46b0c3b4ddfe29a28'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0065_000.markers.yaml, hash: 'sha256:5f5388b1d97741fb4992bb294a5a2f60a3c54e51759eafaa5922dce4516cb1fa'}
-  - {seq: 1, role: markers, filename: assets/KR3l0065_001.markers.yaml, hash: 'sha256:2feea8bdf379fce5691af7df33b0c2b391a8e509dc114f47d02420b06a1296b6'}
+  - {seq: 0, role: markers, filename: assets/KR3l0065_000.markers.yaml, hash: 'sha256:bb4bbfc018f83d6e5dc663023079831637aa80b31ee567fee9960cd2976e9409'}
+  - {seq: 1, role: markers, filename: assets/KR3l0065_001.markers.yaml, hash: 'sha256:a66c26d5653a334e6de5483aa6186095cff6790d148849c12ba7a33dad2389ab'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 張氏可書
   type: section
   level: 1
-hash: sha256:c3e93be3d4ad8ed70556c389280d504f8b711aa250827f9fa7844233d4f0ba92
+hash: sha256:0c9acb120ed040795ab1215143709aac0608b42e89c3e678bcf9a8ddbff8688d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

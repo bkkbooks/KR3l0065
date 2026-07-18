@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR3l0065_000-WYG.yaml, hash: 'sha256:4bf6a83dde12312dcb1cbab7364a64dc3a2548bfee01ddb984cc6faae9a151a4'}
   - {seq: 1, filename: KR3l0065_001-WYG.yaml, hash: 'sha256:e27503e521b34ff322830ab0e5439e16e9a94a5853a84ea023c7a1b20f230562'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0065_000-WYG.markers.yaml, hash: 'sha256:3e7ecde0949fec078f4f9e533a6d37a453e218d1d96705c5bd0accdcb5963a1a'}
-  - {seq: 1, role: markers, filename: assets/KR3l0065_001-WYG.markers.yaml, hash: 'sha256:ad3e52aab98522bc727c35978650446703b5cb42e328c5a5205d98bcad6388b3'}
+  - {seq: 0, role: markers, filename: assets/KR3l0065_000-WYG.markers.yaml, hash: 'sha256:2161c849c5cd6316312e6ccacab31bf6107029e98bc613602fad7b5522335991'}
+  - {seq: 1, role: markers, filename: assets/KR3l0065_001-WYG.markers.yaml, hash: 'sha256:b37fe51671e45f8a7a4f49d2c0b26f7fd094c1a8400ea3224800457fd0bbe0c0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 張氏可書
   type: section
   level: 1
-hash: sha256:fee2556f62900a644ae58a9bc545598707c6669482ffc98b848bc47820d5ecfb
+hash: sha256:f7a6f3a8a8fb3aba6ecdf733522e9dd6de54d111ea8dc6687d1fdfcb2132fe6c
